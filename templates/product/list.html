@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+{{ a.title }}
+{{ a.created_at }}
+{{ a.hunar }}
+
+
+<h1>Mahsulotlar</h1>
+{% for p in products %}
+<p> Title:{{ p.title }}</p>
+<p> Price:{{ p.price }}</p>
+<p> quantity:{{ p.quantity }}</p>
+<p> ID:{{ p.id }}</p>
+<hr>
+{% endfor %}
+
+{% endblock %}
